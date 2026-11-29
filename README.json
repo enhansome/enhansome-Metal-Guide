@@ -48,7 +48,7 @@
                 "open_issues": 113,
                 "owner": "microsoft",
                 "repo": "DirectX-Graphics-Samples",
-                "stars": 6890,
+                "stars": 6889,
                 "topics": []
               },
               "first_seen": "2026-08-28T16:35:10.424Z"
@@ -66,10 +66,10 @@
                 "language": "Java",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-27T10:12:51Z",
-                "open_issues": 341,
+                "open_issues": 342,
                 "owner": "libgdx",
                 "repo": "libgdx",
-                "stars": 25570,
+                "stars": 25574,
                 "topics": [
                   "2d",
                   "3d",
@@ -137,7 +137,7 @@
                 "id": 1579990,
                 "language": "C#",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-27T20:36:46Z",
+                "last_commit": "2026-11-28T22:28:40Z",
                 "open_issues": 785,
                 "owner": "MonoGame",
                 "repo": "MonoGame",
@@ -180,7 +180,7 @@
                 "language": "C++",
                 "license": "BSD-3-Clause",
                 "last_commit": "2026-03-27T22:08:42Z",
-                "open_issues": 1052,
+                "open_issues": 1053,
                 "owner": "ValveSoftware",
                 "repo": "openvr",
                 "stars": 6707,
@@ -297,11 +297,11 @@
                 "id": 44838949,
                 "language": "Swift",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T06:53:28Z",
-                "open_issues": 9692,
+                "last_commit": "2026-11-28T18:46:12Z",
+                "open_issues": 9699,
                 "owner": "swiftlang",
                 "repo": "swift",
-                "stars": 70625,
+                "stars": 70632,
                 "topics": []
               },
               "first_seen": "2026-08-28T16:35:10.424Z"
@@ -394,8 +394,8 @@
                 "id": 33486016,
                 "language": "Swift",
                 "license": "MIT",
-                "last_commit": "2026-11-28T12:08:17Z",
-                "open_issues": 142,
+                "last_commit": "2026-11-28T15:02:57Z",
+                "open_issues": 141,
                 "owner": "onevcat",
                 "repo": "Kingfisher",
                 "stars": 24416,
@@ -429,7 +429,7 @@
                 "open_issues": 500,
                 "owner": "realm",
                 "repo": "realm-swift",
-                "stars": 16604,
+                "stars": 16603,
                 "topics": [
                   "database",
                   "ios",
@@ -460,7 +460,7 @@
                 "open_issues": 54,
                 "owner": "PerfectlySoft",
                 "repo": "Perfect",
-                "stars": 13717,
+                "stars": 13718,
                 "topics": [
                   "perfect",
                   "server-side-swift",
@@ -485,10 +485,10 @@
                 "language": "Swift",
                 "license": "MIT",
                 "last_commit": "2026-11-27T13:14:46Z",
-                "open_issues": 44,
+                "open_issues": 45,
                 "owner": "Alamofire",
                 "repo": "Alamofire",
-                "stars": 42400,
+                "stars": 42399,
                 "topics": [
                   "alamofire",
                   "carthage",
@@ -558,7 +558,7 @@
                 "open_issues": 219,
                 "owner": "Carthage",
                 "repo": "Carthage",
-                "stars": 15140,
+                "stars": 15141,
                 "topics": [
                   "carthage",
                   "cocoa",
@@ -622,7 +622,7 @@
                 "open_issues": 500,
                 "owner": "realm",
                 "repo": "realm-swift",
-                "stars": 16604,
+                "stars": 16603,
                 "topics": [
                   "database",
                   "ios",
@@ -650,10 +650,10 @@
                 "language": "OCaml",
                 "license": "MIT",
                 "last_commit": "2026-11-27T18:03:58Z",
-                "open_issues": 194,
+                "open_issues": 195,
                 "owner": "meta",
                 "repo": "infer",
-                "stars": 15771,
+                "stars": 15774,
                 "topics": [
                   "c",
                   "code-quality",
@@ -682,7 +682,7 @@
                 "open_issues": 0,
                 "owner": "Mantle",
                 "repo": "Mantle",
-                "stars": 11234,
+                "stars": 11233,
                 "topics": [
                   "boilerplate",
                   "json",
@@ -707,7 +707,7 @@
                 "open_issues": 49,
                 "owner": "Quick",
                 "repo": "Quick",
-                "stars": 9821,
+                "stars": 9822,
                 "topics": [
                   "bdd",
                   "carthage",
@@ -736,7 +736,7 @@
                 "open_issues": 107,
                 "owner": "steipete",
                 "repo": "Aspects",
-                "stars": 8404,
+                "stars": 8405,
                 "topics": [
                   "aspects",
                   "hooks",
@@ -763,7 +763,7 @@
                 "open_issues": 709,
                 "owner": "Hammerspoon",
                 "repo": "hammerspoon",
-                "stars": 16499,
+                "stars": 16500,
                 "topics": [
                   "automation",
                   "hammerspoon",
@@ -793,7 +793,7 @@
                 "open_issues": 3,
                 "owner": "jverkoey",
                 "repo": "nimbus",
-                "stars": 6399,
+                "stars": 6398,
                 "topics": [
                   "cocoapods",
                   "ios",
@@ -832,7 +832,7 @@
                 "open_issues": 250,
                 "owner": "isocpp",
                 "repo": "CppCoreGuidelines",
-                "stars": 45502,
+                "stars": 45505,
                 "topics": []
               },
               "first_seen": "2026-08-28T16:35:10.424Z"
@@ -857,10 +857,10 @@
                 "language": "CMake",
                 "license": "MIT",
                 "last_commit": "2026-11-27T23:47:11Z",
-                "open_issues": 1066,
+                "open_issues": 1065,
                 "owner": "microsoft",
                 "repo": "vcpkg",
-                "stars": 27651,
+                "stars": 27657,
                 "topics": [
                   "c",
                   "cmake",
@@ -892,7 +892,7 @@
                 "open_issues": 349,
                 "owner": "mono",
                 "repo": "CppSharp",
-                "stars": 3410,
+                "stars": 3411,
                 "topics": [
                   "bindings",
                   "bridge",
@@ -997,11 +997,11 @@
                 "id": 26038648,
                 "language": "C++",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-28T09:22:00Z",
-                "open_issues": 56,
+                "last_commit": "2026-11-28T16:34:28Z",
+                "open_issues": 57,
                 "owner": "gabime",
                 "repo": "spdlog",
-                "stars": 29843,
+                "stars": 29849,
                 "topics": [
                   "cpp",
                   "cpp11",
@@ -1022,7 +1022,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T12:54:38.600Z",
+    "last_updated": "2026-11-29T13:16:10.249Z",
     "original_repository_info": {
       "archived": false,
       "description": "Metal Guide",
